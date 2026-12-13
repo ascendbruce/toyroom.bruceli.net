@@ -72,7 +72,7 @@ permalink: "/tw/audiophile/"
 * **Apple AirPods Pro** - 等到有一定程度防水 & 有抗噪才終於願意入手的 AirPods
 * **Apple AirPods Pro 2** - 想說也是幾乎天天用 AirPods Pro（通勤的時候）、就脫手 1 代升級，調音跟通透模式有進化
 * **B&W PI7 S2** - 捷運通勤可能是我最常聽有空聽音樂的時候，這種時候卻只能用 AirPods Pro 也太可惜，所以為了音質，買了 B&W 的真無線耳機，小小的耳機但聲音確實很爽。但是這種真無線就是消耗品，在保固內發生故障，加上非 Apple 生態系連線很不靈，一氣之下就賣掉了
-* ⭐ **Apple AirPods Pro 3** - 因為 2 代那副給我家人當助聽器了，所以入手 3 代，仍然是為了整體方便性、好攜帶
+* ⭐ **Apple AirPods Pro 3** - 因為 2 代那副給我家人當助聽器了，所以入手 3 代，仍然是為了整體方便性、好攜帶，但跟我的耳性比較不合
 
 ## 音響
 
@@ -86,8 +86,8 @@ permalink: "/tw/audiophile/"
 * **Edifier U29** - 處分掉 Focal XS Book 後想說隨意買個兩聲道，這組雖然小巧聲音又不錯，但低音實在太弱了不行
 * **Creative Pepple** - 所以買了差不多等級但強調低音的，結果覺得音質不行，最後跟 U29 一起賣掉了
 * **Bose Companion 20** (簡稱 C20) - 處分掉兩個便宜喇叭以後，想起之前聽到 Companion 2 覺得低音很夠，想說 Bose 產品應該可信吧，就二手撈了一台 C20。初聽確實低音很濃，但聽著聽著就覺得很糊
-* **Edifier R1280DB** - 搬回台灣後不久 Bose C20 壞掉，那個時期又特別沒預算，於是趁特價以 3 千不到入手這台，音質海放萬元等級的 Bose C20
 * **Fake brand model** -  如果你看到這行，你大概也是個燒友吧，有機會見面聊天的時候，請務必告訴我你看到了這行
+* **Edifier R1280DB** - 搬回台灣後不久 Bose C20 壞掉，那個時期又特別沒預算，於是趁特價以 3 千不到入手這台，音質海放萬元等級的 Bose C20
 * ⭐️ **Genelec 8020D** - 集氣了好一陣子，終於入手更上一階的喇叭（價位大概是前面歷代喇叭的加總）
 * **Sony SRS-NS7** - 這個比較微妙一點，但姑且算是喇叭（？），頸掛式，介於耳機跟喇叭之間，在家裡走動做家務的時候使用很方便，後來控制按鈕脫落損壞
 * ⭐️ **Apple HomePod 二代** - 反正頸掛式喇叭都列入了，這個總可以列入吧。就是搭配 Apple TV 日常用
@@ -95,14 +95,16 @@ permalink: "/tw/audiophile/"
 * ⭐️ **audio-technica AT-SP105** - USB 供電+訊號的主動式喇叭，一條線搞定、非常方便，音質以這個價位、體積跟形式來說夠好了，要是當初有這個產品的話我大概就不會買 Edifier U29, R1280DB 跟 Creative Pepple 了
 * ⭐️ **B&W 805 D4** - 完成「入手 B&W 800 系列」的夢想，因為熟識的店家剛好有品項不錯的二手，想說這對的二手價蠻保值的，就算之後要賣掉也虧很少（當作租金），就趁機圓夢一下了
 * ⭐️ **Sony HT-AN7 (Theater U)** - 因為頸掛式喇叭 Sony SRS-NS7 損壞，買的後代產品，聽歌音質有提升，但頸掛式就是求個方便
+* ⭐️ **JBL Soundgear Frames Square** - 也是型態比較奇特的產品，可以換成光學鏡片，聽歌的低頻實在有點勉強，但一邊做家事一邊聽還可以，對我來說就是跟頸掛式同一類的使用情境
 
-DAC 或擴大機族譜：
+訊源 / DAC / 擴大機族譜：
 
 * **FOSTEX PC100USB**
 * **TEAC HA-P50SE**
-* **AudioQuest DragonFly Cobalt (藍蜻蜓)**
+* **AudioQuest DragonFly Cobalt** (俗稱藍蜻蜓)
 * **TEAC UD-505-X**
 * ⭐️ **TEAC UD-701N**
 * ⭐️ **ifi GO bar Kensei**
 * ⭐️ **NAD C388**
 * ⭐️ **Benchmark HPA4**
+* ⭐️ **Ferrum Audio WANDLA GoldenSound Edition**
