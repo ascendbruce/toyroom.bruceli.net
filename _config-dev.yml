@@ -8,4 +8,9 @@ plugins:
   - jemoji
   - jekyll-redirect-from
   - jekyll-sitemap
+  - jekyll-default-layout
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-relative-links
+  - jekyll-titles-from-headings
   # Excluding Jekyll-feed in dev for faster regeneration, improving live-reload experience.

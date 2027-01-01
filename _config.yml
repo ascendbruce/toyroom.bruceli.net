@@ -30,7 +30,8 @@ github_username:  ascendbruce
 linkedin_username:  ascendbruce
 facebook_username: BruceToyRoom
 youtube_username: BruceToyRoom
-author: Bruce Li
+author:
+  name: Bruce Li
 
 markdown: CommonMarkGhPages
 # markdown: kramdown
@@ -48,17 +49,27 @@ defaults:
     values:
       author: "Bruce Li"
 
-header_pages:
-  - about-tw.md
-  - now-tw.md
-  - follow-me-tw.md
-  - support-tw.md
-  - search.html
 
 # Build settings
-show_excerpts: true
 theme: minima
+minima:
+  skin: classic
+  show_excerpts: true
+  nav_pages:
+    - about-tw.md
+    - now-tw.md
+    - follow-me-tw.md
+    - support-tw.md
+    - search.html
+  social_links:
+    - { title: "Facebook", icon: facebook, url: "https://www.facebook.com/BruceToyRoom" }
+    - { title: "GitHub", icon: github, url: "https://github.com/ascendbruce" }
+    - { title: "LinkedIn", icon: linkedin, url: "https://www.linkedin.com/in/ascendbruce" }
+    - { title: "X (Twitter)", icon: x-twitter, url: "https://x.com/BruceToyRoom" }
+    - { title: "YouTube", icon: youtube, url: "https://www.youtube.com/BruceToyRoom" }
 timezone: Asia/Taipei
+# The legacy GitHub Pages build published future-dated posts
+future: true
 
 plugins:
   - jekyll-feed
@@ -66,8 +77,21 @@ plugins:
   - jemoji
   - jekyll-redirect-from
   - jekyll-sitemap
+  # Implicitly enabled by the legacy GitHub Pages build; kept for identical output
+  - jekyll-default-layout
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-relative-links
+  - jekyll-titles-from-headings
 
 # plugins settings
+sass:
+  style: compressed
+  sourcemap: never
+  # minima 3.0.0.dev still uses @import and global color functions
+  quiet_deps: true
+  silence_deprecations: [import, global-builtin, color-functions]
+
 commonmark:
   options: ["UNSAFE", "SMART", "FOOTNOTES"]
   extensions: ["strikethrough", "autolink", "table"]
