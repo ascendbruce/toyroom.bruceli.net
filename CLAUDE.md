@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Site Overview
 
-This is a Jekyll-based blog for "Bruce 的玩具間 Blog" hosted on GitHub Pages. The site uses the Minima theme with customizations and supports multiple languages (primarily Traditional Chinese, some English and Japanese content).
+This is a Jekyll 4 blog for "Bruce 的玩具間 Blog", built by GitHub Actions and hosted on GitHub Pages. The site uses the Minima 3 theme (pinned to a GitHub commit in `Gemfile`) with customizations and supports multiple languages (primarily Traditional Chinese, some English and Japanese content).
 
 ## Development Commands
 
@@ -12,20 +12,20 @@ This is a Jekyll-based blog for "Bruce 的玩具間 Blog" hosted on GitHub Pages
 
 ```bash
 # Normal server with drafts
-jekyll server --drafts --config _config.yml,_config-dev.yml -P 4001
+bundle exec jekyll server --drafts --config _config.yml,_config-dev.yml -P 4001
 
 # With livereload for development
-jekyll server --livereload --drafts --config _config.yml,_config-dev.yml -P 4001 --incremental
+bundle exec jekyll server --livereload --drafts --config _config.yml,_config-dev.yml -P 4001 --incremental
 
 # Force rebuild all and start with livereload
-jekyll build --drafts --config _config.yml,_config-dev.yml; jekyll server --livereload --drafts --config _config.yml,_config-dev.yml -P 4001 --incremental
+bundle exec jekyll build --drafts --config _config.yml,_config-dev.yml; bundle exec jekyll server --livereload --drafts --config _config.yml,_config-dev.yml -P 4001 --incremental
 ```
 
 ### Basic Jekyll Commands
 
 ```bash
-jekyll build     # Build site
-jekyll server    # Start development server (basic)
+bundle exec jekyll build     # Build site
+bundle exec jekyll server    # Start development server (basic)
 bundle install   # Install Ruby dependencies
 ```
 
@@ -41,11 +41,11 @@ bundle install   # Install Ruby dependencies
 
 ### Key Configuration
 
-- **Theme**: Uses Minima theme with customizations
-- **Markdown**: CommonMarkGhPages processor with UNSAFE, SMART, FOOTNOTES options
+- **Theme**: Minima 3 (`minima:` key in `_config.yml`: skin, nav_pages, social_links, show_excerpts). Head additions go in `_includes/custom-head.html`
+- **Markdown**: CommonMarkGhPages processor (vendored in `_plugins/jekyll_commonmark_ghpages.rb`, since the gem only supports Jekyll 3) with UNSAFE, SMART, FOOTNOTES options
 - **Collections**: `_labels` collection for tag pages with permalink `/labels/:path`
 - **Timezone**: Asia/Taipei
-- **Plugins**: jekyll-feed, jekyll-seo-tag, jemoji, jekyll-redirect-from, jekyll-sitemap
+- **Plugins**: jekyll-feed, jekyll-seo-tag, jemoji, jekyll-redirect-from, jekyll-sitemap, plus the plugins the legacy GitHub Pages build enabled implicitly (jekyll-default-layout, jekyll-optional-front-matter, jekyll-readme-index, jekyll-relative-links, jekyll-titles-from-headings). Keep `_config.yml` and `_config-dev.yml` plugin lists in sync
 
 ### Tag Management System
 
@@ -62,9 +62,9 @@ bundle install   # Install Ruby dependencies
 
 ### Deployment
 
-- Hosted on GitHub Pages
+- Hosted on GitHub Pages, built and deployed by `.github/workflows/pages.yml` (Pages source: GitHub Actions)
 - Deploy by pushing to master branch on https://github.com/ascendbruce/toyroom.bruceli.net
-- Uses GitHub Pages build process (no separate build step required)
+- Pull requests run the build job only (no deploy)
 
 ## Development Notes
 
