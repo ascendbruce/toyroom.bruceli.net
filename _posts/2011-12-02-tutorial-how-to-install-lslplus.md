@@ -14,11 +14,11 @@ redirect_from:
 <a href="{% link _posts/2011-12-02-tutorial-how-to-install-lslplus-en.md %}" class="lang-btn">EN</a>
 <a href="{% link _posts/2011-12-02-tutorial-how-to-install-lslplus.md %}" class="lang-btn lang-current">TW</a>
 
-LSL stands for Lindin Script Language. [There are some alternative editors][1].
+LSL stands for Linden Script Language. [There are some alternative editors][1].
 
 = = = = = =
 
-這份教學講的是lslplus，不過這個專案已經停擺了，有個folk project叫[lslforge][2]，建議用這個。
+這份教學講的是lslplus，不過這個專案已經停擺了，有個fork project叫[lslforge][2]，建議用這個。
 
 1. 安裝Eclipse IDE，如果你只會拿來寫LSL，那就下載C/C++版
 

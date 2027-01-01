@@ -49,7 +49,7 @@ excerpt: 過年在老家無聊的時候開始處理一些堆積已久的數位�
 
 首先要注意 Logdown 匯出檔案有一些潛在問題：
 
-1. 文章 title 內有單引號會變成不合法 YAML，遇到時改成用 double quoutes 包字串即可解決
+1. 文章 title 內有單引號會變成不合法 YAML，遇到時改成用 double quotes 包字串即可解決
 2. Front matter 裡雖然有 `published:` key，但就算是草稿還是會給 true
 3. 匯出檔會包含不該存在的 posts，猜測是因為用 soft-delete 機制沒注意到 scope
 

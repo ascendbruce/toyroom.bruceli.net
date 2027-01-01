@@ -86,7 +86,7 @@ redirect_from:
 
 		scp /tmp/backup.tar.gz username@another.server.com:/home/username/backups/backup.tar.gz
 
-此時他應該會問你在 `another.server.com` 的密碼，但我們接下來要用 crontab 自動執行啊！被詢問密碼檔下來就不能自動化了，所以請參考 [兩行指令搞定 Linux SSH登入免密碼][3]，想再深入了解一點的話可以看 [josephj：SSH 免密碼登入][4]。
+此時他應該會問你在 `another.server.com` 的密碼，但我們接下來要用 crontab 自動執行啊！被詢問密碼擋下來就不能自動化了，所以請參考 [兩行指令搞定 Linux SSH登入免密碼][3]，想再深入了解一點的話可以看 [josephj：SSH 免密碼登入][4]。
 
 
 ### 以上步驟寫成 shell script 並用 crontab 自動執行
@@ -95,7 +95,7 @@ redirect_from:
 接下來要合體了
 
 
-#### 1. 開一個 `system_backup.sh` 檔案，然後把把上兩步驟的丟進去
+#### 1. 開一個 `system_backup.sh` 檔案，然後把上兩步驟的丟進去
 
 
 第一行記得寫這個：
@@ -146,7 +146,7 @@ redirect_from:
 
 關於 crontab 的設定請參考 [鳥哥-crontab][5]。
 
-需注意的是我的 server 的時區是UTC，而我希望他在 12:10AM UTC+8 的時後備份，所以要 24-8 = 16點。
+需注意的是我的 server 的時區是UTC，而我希望他在 12:10AM UTC+8 的時候備份，所以要 24-8 = 16點。
 
 
 ## 追加

@@ -21,7 +21,7 @@ redirect_from:
 
 其實PRX本來就是元祖，不過當初要用APN功能的時候，PRX的版本還不支援rails 3，自己也沒有把握能修好，所以就改用了已支援rails 3的fork。
 
-沒想到過了一年多，PRX版已支援rails 3、而且新增了一些我需要的功能；當初選用的folk反而一直沒有更新…，只好再換回來。
+沒想到過了一年多，PRX版已支援rails 3、而且新增了一些我需要的功能；當初選用的fork反而一直沒有更新…，只好再換回來。
 
 
 ### 重大變更與新功能
@@ -49,14 +49,14 @@ redirect_from:
 		bundle install
 
 
-#### 補新版的 migrateions
+#### 補新版的 migrations
 
 
 		rails generate apn_on_rails:install
 
 
 * 如果遇到名稱衝突，可能要先將舊的改名，跑完再改回來、並把重複的刪掉。
-* README裡有提到migration 002 `create_apn_notifications` 被手動修改過，可能會造成問題。於果有遇到請參考 [Upgrade Notes小節][2]。但他的migrations其實也有寫防呆，應該不會有問題才對（我自己沒遇到問題）。
+* README裡有提到migration 002 `create_apn_notifications` 被手動修改過，可能會造成問題。如果有遇到請參考 [Upgrade Notes小節][2]。但他的migrations其實也有寫防呆，應該不會有問題才對（我自己沒遇到問題）。
 
 
 
@@ -94,7 +94,7 @@ redirect_from:
 #### Errno::ENOENT: No such file or directory - /config/apple_push_notification_development.pem
 
 
-因為我是我直接捨棄cert file的方法，所以我想讓他閉嘴。如果你想沿用cert file，可能可以試試看把那段改寫成 `Rails.root.join('config', 'apple_push_notification_development.pem')`
+因為我是直接捨棄cert file的方法，所以我想讓他閉嘴。如果你想沿用cert file，可能可以試試看把那段改寫成 `Rails.root.join('config', 'apple_push_notification_development.pem')`
 
 依照教學執行
 

@@ -23,7 +23,7 @@ I'm not sure if it requires VirtualBox Guest Additions. But I did install it.
 ## Enable USB 2.0 (EHCI) Controller
 Settings > Ports > USB
 
-> You may want to add an USB Device Filter. In my machine, the card reader shown as `Generic USB2.0-CRW` (you need to plug in first to let system detect it)
+> You may want to add a USB Device Filter. In my machine, the card reader is shown as `Generic USB2.0-CRW` (you need to plug in first to let system detect it)
 
 <img src="http://1.bp.blogspot.com/-UAn2Zl0ue8s/UYD7Gua60QI/AAAAAAAABL0/UYBA-m0NkCs/s1600/enable_usb_2.png"></img>
 

@@ -14,7 +14,7 @@ redirect_from:
 		irb(main):001:0> Time.parse("16:30")
 		NoMethodError: undefined method `parse' for Time:Class
 
-Also rfc2822(), httpdate() and xmlschema(date) raises this error.
+Also rfc2822(), httpdate() and xmlschema(date) raise this error.
 
 
 Solution: require the time.rb:

@@ -13,9 +13,9 @@ redirect_from:
 <a href="{% link _posts/2010-02-22-make-acts-as-versioned-know-belongs-to-en.md %}" class="lang-btn lang-current">EN</a>
 <a href="{% link _posts/2010-02-22-make-acts-as-versioned-know-belongs-to.md %}" class="lang-btn">TW</a>
 
-acts_as_versioned is a great plug-in for Rails. It can keep track of all modifications to your target model with only a little setup. But it seems not support has_*/belongs_to association by default. So let's see how to enable this.
+acts_as_versioned is a great plug-in for Rails. It can keep track of all modifications to your target model with only a little setup. But it seems not to support has_*/belongs_to association by default. So let's see how to enable this.
 
-Assume that you are going to keep track of the 'Post' model. and this is probably your model looks like:
+Assume that you are going to keep track of the 'Post' model. and this is probably what your model looks like:
 
 		class Post < ActiveRecord::Base
 		acts_as_versioned

@@ -13,7 +13,7 @@ comments: true
 
 出國相關須知可以參考 [playbook](https://github.com/rocodev/playbook) 這個 repo，這次新得到的經驗很快就會發 Pull Request。
 
-我的程度並不高，加上英文也不到 profressional 程度 (TOEIC 700 左右)，總結來說，很多課程我都是跟不上的，以下的筆記大多也是很模糊或初步的 memo，請不要太多期待 ~_~
+我的程度並不高，加上英文也不到 professional 程度 (TOEIC 700 左右)，總結來說，很多課程我都是跟不上的，以下的筆記大多也是很模糊或初步的 memo，請不要太多期待 ~_~
 
 ## 講題學到的東西
 
@@ -216,7 +216,7 @@ describe User do
 ### Improve Performance Quick and Cheap: Optimize Memory and Upgrade to Ruby 2.1
 
 * 沒有記憶體最佳化的 ruby 2.1，速度跟以前版本沒有差多少
-* 記憶體最佳化後才能速度才會大幅提昇
+* 記憶體最佳化後速度才會大幅提昇
 * 就算是舊版，注意記憶體問題也能得到好處
 
 這個講題主要是在講如何 tune ruby 2.1 的 GC
@@ -283,7 +283,7 @@ Guidebook 是一個已經被很多學校、活動反覆驗證過的 app (現在 
 
 ### 為什麼要去這種超噴錢的 conf
 
-最主要是跳出舒適圈，觀摩別人能做到什麼程度，順便教交朋友，與不同文化的人交流想法。
+最主要是跳出舒適圈，觀摩別人能做到什麼程度，順便交朋友，與不同文化的人交流想法。
 
 我很確定去這場 conf 不可能讓我在 1 年內加薪加到賺回來，但這些經驗很可能帶給我長遠的影響。
 

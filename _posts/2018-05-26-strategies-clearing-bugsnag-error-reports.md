@@ -22,7 +22,7 @@ Error monitoring 工具已經是必備工具了，但你是否也見過這樣的
 * **要求所有成員打開 slack channel 通知** ★️ 重點
 * 區分出不需要處理的，一次性調整成 Info
 * 在寫 [handled error](https://docs.bugsnag.com/platforms/ruby/rails/reporting-handled-errors/) 時，情況允許的話直接用程式設定成 Info
-* 有統一的管票系統，以免重複工。Bugsnag 也有一鍵開票的功能
+* 有統一的管票系統，以免重複工作。Bugsnag 也有一鍵開票的功能
 * 當出現洪水般的錯誤時，確認狀況後 snooze，並盡快修復
 
 結果：

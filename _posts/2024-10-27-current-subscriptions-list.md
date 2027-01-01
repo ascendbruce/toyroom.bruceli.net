@@ -23,7 +23,7 @@ tags:
 | Adobe Lightroom     | 257          | 照片修圖軟體 |
 | Obsidian Sync       | 253          | 因為 Obsidian 是我的主要筆記軟體，有跨裝置 sync 還是比較方便 |
 | Heptabase           | 225          | 用來思考大問題特別好用、思考起來比較流暢 |
-| Fantastical*        | 147          | 功能更強、UI 更精緻的的行事曆 app |
+| Fantastical*        | 147          | 功能更強、UI 更精緻的行事曆 app |
 | Coggle*             | 16           | 心智圖工具 |
 
 > - Fantastical*: 老實說 mac 內建的 Calendar 就有 95 分以上，起心動念想訂是因為 Calendar Sets 功能，但我覺得只為了這一個功能訂閱並不那麼值得，所以我訂下去的原因大概有 60% 的成分是追求 "生活品質"，畢竟還是蠻頻繁用 calendar app 的。

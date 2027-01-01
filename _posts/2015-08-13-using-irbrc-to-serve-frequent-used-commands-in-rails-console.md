@@ -14,7 +14,7 @@ excerpt: Finding your own user account in rails console is very frequent command
 <a href="{% link _posts/2015-08-13-using-irbrc-to-serve-frequent-used-commands-in-rails-console.md %}" class="lang-btn lang-current">EN</a>
 <a href="{% link _posts/2014-06-14-using-irbrc-to-serve-frequent-used-commands-in-rails-console.md %}" class="lang-btn">TW</a>
 
-Finding your own user account in rails console is very frequent command in daily work. But key the full command is very inconvenient and waste time. You can use this technique to save time!
+Finding your own user account in rails console is a very frequent command in daily work. But key the full command is very inconvenient and wastes time. You can use this technique to save time!
 
 ## Solution
 
@@ -36,6 +36,6 @@ Then in rails console:
   ...
 ```
 
-You can put most frequent used commands in there. But watch out for name collision.
+You can put most frequently used commands in there. But watch out for name collision.
 
-> p.s. I used to put a `app/models/dev.rb` in every projects. But it gets inconvenient when maintaining too many projects. Also your colleagues might have a different shortcut preferences. So I decided to put them in `~/.pryrc`
+> p.s. I used to put a `app/models/dev.rb` in every project. But it gets inconvenient when maintaining too many projects. Also your colleagues might have different shortcut preferences. So I decided to put them in `~/.pryrc`

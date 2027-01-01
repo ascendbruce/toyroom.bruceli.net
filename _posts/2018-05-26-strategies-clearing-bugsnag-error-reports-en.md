@@ -24,7 +24,7 @@ Following strategies are what I usually do when I need to introduce error monito
 * **Ask all team members to enable slack notification of the channel.**  ★️ important
 * Classify errors that don't require action. Set them to "Info" (low severity) for one time.
 * When working on [handled error reporting](https://docs.bugsnag.com/platforms/ruby/rails/reporting-handled-errors/), set it to low severity if applicable.
-* Use an issue tracking system and integrate with Bugsnag's worflow automation. To avoid duplicate work on resolving the same Bugsnag report.
+* Use an issue tracking system and integrate with Bugsnag's workflow automation. To avoid duplicate work on resolving the same Bugsnag report.
 * When the flood of error notifications come, identify the issue, snooze the notification and fix it ASAP.
 
 The result:
@@ -32,7 +32,7 @@ The result:
 Every member receives notifications. A flood of errors happens from time to time. However, everyone is happy:
 
 * Developers know that something really needs to take a look when receiving a notification.
-* Business owner knows that those errors will be noticed very soon. No need to watch after developers.
+* Business owner knows that those errors will be noticed very soon. No need to watch over developers.
 * Users won't be put aside and seeing the same error for days.
 
 Further reading:

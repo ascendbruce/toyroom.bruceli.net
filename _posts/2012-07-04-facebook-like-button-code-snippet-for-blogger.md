@@ -1,5 +1,5 @@
 ---
-title: Facebook like button code snippet for Google Blogger (iframe, 3 different style)
+title: Facebook like button code snippet for Google Blogger (iframe, 3 different styles)
 published: true
 date: 2012-07-04 10:00
 tags: []
@@ -19,9 +19,9 @@ Most people place like button in post footer. To do that, paste code snippet rig
 		<div class='post-footer'>
 
 
-So, here are 3 most popular style of like button:
+So, here are 3 most popular styles of like button:
 
-Standar layout **with** face:
+Standard layout **with** face:
 
 		<iframe allowTransparency='true' expr:src='&quot;http://www.facebook.com/plugins/like.php?href=&quot;
 		+ data:post.url + &quot;&amp;layout=standard&amp;show_faces=true&amp;width=450&amp;action=like&amp;font=verdana&amp;colorscheme=light&quot;'
@@ -32,7 +32,7 @@ Standar layout **with** face:
 
 
 
-Standar layout **without** face:
+Standard layout **without** face:
 
 		<iframe allowTransparency='true' expr:src='&quot;http://www.facebook.com/plugins/like.php?href=&quot;
 		+ data:post.url + &quot;&amp;layout=standard&amp;show_faces=false&amp;width=450&amp;height=35&amp;action=like&amp;font=verdana&amp;colorscheme=light&quot;'

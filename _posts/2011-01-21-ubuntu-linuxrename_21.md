@@ -49,7 +49,7 @@ files 是要被改的檔案，可以使用星號*與?
 
 
 1. [Google it][3]
-2. 用[Rubular][4] Lvie玩RegExp，不過這是for Ruby的，有一些細節可能不太一樣。
+2. 用[Rubular][4] Live玩RegExp，不過這是for Ruby的，有一些細節可能不太一樣。
 
 
 

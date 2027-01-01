@@ -9,7 +9,7 @@ comments: true
 redirect_from:
   - /2012/11/todoist-add-task-not-working-in-chrome.html
 ---
-[todoist.com][1] behaves strange in my chrome (mac). I can't add any new tasks either edit tasks nor sorting.
+[todoist.com][1] behaves strangely in my chrome (mac). I can't add any new tasks either edit tasks nor sorting.
 
 I am not sure which is the actual key to solve this problem. I did two things and after restart Chrome, it back to works correctly.
 
@@ -23,9 +23,9 @@ I cleaned cache (but not restart chrome yet) and tried. But still not working. 
 
 ### 2. Use [NoScript][2] extension to block suspicious sites
 
-I opened up inspector and found out that every time I click on 'add task above' or 'add task below', it throws a javascript error. And the script file which contains the problem line is from a site called '8-apps.net'. I don't know this site, I think is included by an extension. So I'm gonna block it.
+I opened up inspector and found out that every time I click on 'add task above' or 'add task below', it throws a javascript error. And the script file which contains the problem line is from a site called '8-apps.net'. I don't know this site, I think it is included by an extension. So I'm gonna block it.
 
-NoScript extension do need some configuration. If you don't set it up, It will block nearly ALL sites by default.
+NoScript extension does need some configuration. If you don't set it up, It will block nearly ALL sites by default.
 
 
 ### 3. Restart chrome

@@ -34,7 +34,7 @@ excerpt: 因為我手上有幾個肥大的 projects，啟動時間可以到達 6
 
 的時間單位是秒。我的想法是上班時間是 8+1 小時，所以再長一點基本上就沒問題了， ~~每天早上來只要把所有頁面打開（我集中在一個 bookmark folder），一整天都可以快樂的使用不必等~~ 這樣會很佔記憶體，所以還是只開有用到的吧。
 
-必要的時候還是可以用原本的方法重新啟動 app (`touch tmp/restart.txt`, `powder restart` 或用直接用 [Anvil](http://anvilformac.com/))。
+必要的時候還是可以用原本的方法重新啟動 app (`touch tmp/restart.txt`, `powder restart` 或直接用 [Anvil](http://anvilformac.com/))。
 
 ## pow 如何跟 spring/zeus 合作
 

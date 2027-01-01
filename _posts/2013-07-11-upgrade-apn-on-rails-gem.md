@@ -13,9 +13,9 @@ comments: true
 <a href="{% link _posts/2013-07-10-upgrade-apn-on-rails-gem.md %}" class="lang-btn">TW</a>
 
 ### Major changes
-* send_notifications method in PRX's did not accept an array of notifications as paramter. It sends all unsent notifications.
+* send_notifications method in PRX's did not accept an array of notifications as parameter. It sends all unsent notifications.
 * Add `APN::App`. Put cert in database and allow you to send to multiple iOS apps with 1 rails app
-* Add `APN::Group`. Allow you to send group notifications. (But it still send one by one to Apple APN server)
+* Add `APN::Group`. Allow you to send group notifications. (But it still sends one by one to Apple APN server)
 
 
 ### Steps
@@ -27,23 +27,23 @@ And
 
     bundle install
 
-#### Migrateions
+#### Migrations
 
     rails generate apn_on_rails:install
 
 * If it complains about some migrations have a same name, rename the old migrations and run again, delete the duplicated and rename back.
-* README says that maigration 002 `create_apn_notifications` was modified by hand and may cause a problem. See [Upgrade Notes](https://github.com/PRX/apn_on_rails/blob/master/README.textile#upgrade-notes) if needed.
+* README says that migration 002 `create_apn_notifications` was modified by hand and may cause a problem. See [Upgrade Notes](https://github.com/PRX/apn_on_rails/blob/master/README.textile#upgrade-notes) if needed.
 
 And
 
     rake db:migrate
 
 #### Create first APN::App and move cert into database
-Copy the content of `/config/apple_push_notification_development.pem` and `apple_push_notification_production` and save into APN::app#apn_dev_cert and APN::app#apn_prod_cert. [See this post](http://stackoverflow.com/questions/11533529/uninitialized-constant-apnapprails-env). (but you need to reslove the massive-assignment problem before running it on rails 3.2)
+Copy the content of `/config/apple_push_notification_development.pem` and `apple_push_notification_production` and save into APN::app#apn_dev_cert and APN::app#apn_prod_cert. [See this post](http://stackoverflow.com/questions/11533529/uninitialized-constant-apnapprails-env). (but you need to resolve the massive-assignment problem before running it on rails 3.2)
 
 
-#### Modifiy APN::Notification.send_notifications and let it accept an array of notificaitons
-Because that the natescherer:apn_on_rails folk accepts an array of notificaitons to send. But the PRX one are not. So I added it by hand.
+#### Modify APN::Notification.send_notifications and let it accept an array of notifications
+Because that the natescherer:apn_on_rails fork accepts an array of notifications to send. But the PRX one are not. So I added it by hand.
 
 Create `config/initializers/apn_notification_reopen.rb`
 

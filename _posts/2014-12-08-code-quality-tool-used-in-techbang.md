@@ -14,11 +14,11 @@ comments: true
 
 ## RSpec
 
-比起這篇要介紹的其他項目，測試算是不太一樣的類別，但它很重要。例如改 `Apple` modle 意外的搞爆 `Banana` controller 而不知，如果你沒寫測試，可能就會到上線後才知道。
+比起這篇要介紹的其他項目，測試算是不太一樣的類別，但它很重要。例如改 `Apple` model 意外的搞爆 `Banana` controller 而不知，如果你沒寫測試，可能就會到上線後才知道。
 
 > 小作業：去查 regression testing 跟 non-regression testing 是什麼
 
-寫這篇的時候，T客邦的測試大部分還是很陽春的狀態，覆蓋率不高、寫法也沒有特別遵循一些已知的 guidelines，但即使是最基本的測試也可以享受到一些好處。T客邦的測試寫法還有很大個改善空間，就等優秀的你來應徵。(☉▽☉)
+寫這篇的時候，T客邦的測試大部分還是很陽春的狀態，覆蓋率不高、寫法也沒有特別遵循一些已知的 guidelines，但即使是最基本的測試也可以享受到一些好處。T客邦的測試寫法還有很大的改善空間，就等優秀的你來應徵。(☉▽☉)
 
 加入 Gemfile
 
@@ -61,7 +61,7 @@ end
 
 如果你使用 capistrano 做 deploy，但沒有架 CI server 的話，可以參考 [Use codeclimate-test-reporter without a CI server]({% link _posts/2014-11-15-use-codeclimate-test-reporter-without-a-ci-server.md %}) 把 run_tests 的 capistrano task 設定好，如此一來若有忘記跟著功能程式碼一起修改的 test 敗壞的話，就會阻止你 deploy。(這部分是學自 [Reliably Deploying Rails Applications](https://leanpub.com/deploying_rails_applications) 一書)
 
-## Coding style, code smell 與 best pratices 工具
+## Coding style, code smell 與 best practices 工具
 
 這幾個項目其實都不用寫在 Gemfile 內，但我習慣直接加進去，因為只要 bundle install 就都裝好了，且以後新人即使一開始不知道有這些 gems 可用、只要肯搜尋各個 gems 的用法就也會發現。
 
@@ -96,7 +96,7 @@ brakeman
 
 就會看到它提出的建議，似乎大部分建議也都可以在官方的 [Ruby on Rails Security Guide](http://guides.rubyonrails.org/security.html) 看到。
 
-### rails best pratices
+### rails best practices
 
 是依照社群維護的 [Rails Best Practices](http://rails-bestpractices.com/) 提供寫法建議，常見的建議有：[在 partial 內不要用 @instance_variable](http://rails-bestpractices.com/posts/27-replace-instance-variable-with-local-variable)、[使用 render 的簡化寫法](http://rails-bestpractices.com/posts/61-simplify-render-in-views)、[應該從 view 移到 model](http://rails-bestpractices.com/posts/25-move-code-into-model) / [controller](http://rails-bestpractices.com/posts/24-move-code-into-controller) / [helper 的 code](http://rails-bestpractices.com/posts/26-move-code-into-helper)、[移除行尾空白](http://rails-bestpractices.com/posts/60-remove-trailing-whitespace) 等。
 
@@ -190,7 +190,7 @@ rubocop
 
 ### [Hound](https://houndci.com/)
 
-是 Rubocup + CoffeeLint + JSHint 的服務
+是 Rubocop + CoffeeLint + JSHint 的服務
 且偵測到問題會自動在 Pull Request 上直接留言
 
 計費方式
@@ -201,7 +201,7 @@ rubocop
 ### [Code Climate](https://codeclimate.com/)
 
 是 Brakeman + 複雜度與重複性 的網路服務
-其介面設計的很漂亮，且若有誤判可以從網頁介面隱藏掉（如果你自己跑 brakeman 的話，可能就要自己記住那個其實是誤判等等）
+其介面設計得很漂亮，且若有誤判可以從網頁介面隱藏掉（如果你自己跑 brakeman 的話，可能就要自己記住那個其實是誤判等等）
 
 計費方式
 

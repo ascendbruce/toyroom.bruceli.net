@@ -18,7 +18,7 @@ image: /images/posts/2019-12-15-1_XsrKIjkc5RiaXahv8K786w.jpg
 
 ## No JS iOS app — — 最棒的網路新聞瀏覽體驗
 
-這個 app 主要功能就是用一個停用 JavaScript 的 web view 開啟你指定的 URL。雖然不是個完整的 web browser，但不得不說用這個看網路新聞跟 blog 真的是史上最佳體驗。速度快、不會跳廣告、不會干擾操作，妨礙閱讀的破版偶爾才會發生。但廣告的漏網之魚是 0，其他任何 ad-bocker 都辦不到。
+這個 app 主要功能就是用一個停用 JavaScript 的 web view 開啟你指定的 URL。雖然不是個完整的 web browser，但不得不說用這個看網路新聞跟 blog 真的是史上最佳體驗。速度快、不會跳廣告、不會干擾操作，妨礙閱讀的破版偶爾才會發生。但廣告的漏網之魚是 0，其他任何 ad-blocker 都辦不到。
 
 我 screen record 兩個範例，各位感受一下：
 
@@ -65,7 +65,7 @@ image: /images/posts/2019-12-15-1_XsrKIjkc5RiaXahv8K786w.jpg
 - Aimer
   ✅ 有生之年也想聽一場
 - May'n
-  原本沒有特別期待，但演出跟互動感非常棒，是個意外收獲
+  原本沒有特別期待，但演出跟互動感非常棒，是個意外收穫
 - 大塚愛 AIO PIANO
   ✅ 有生之年也想聽一場
 - 鈴木このみ

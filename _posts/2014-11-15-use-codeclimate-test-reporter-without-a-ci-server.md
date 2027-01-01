@@ -46,7 +46,7 @@ set :tests, ["spec"]
 before :deploy, "deploy:run_tests"
 ```
 
-It will run test before every deploy. And stop deploy process if there are any failed test.
+It will run tests before every deploy. And stop deploy process if there are any failed tests.
 
 ## 2. Install and setup codeclimate-test-reporter
 
@@ -67,7 +67,7 @@ require "codeclimate-test-reporter"
 CodeClimate::TestReporter.start
 ```
 
-Manually tirgger fist test report (your project token can be found at `Settings > Test Coverage`)
+Manually trigger first test report (your project token can be found at `Settings > Test Coverage`)
 
 ``` shell (in terminal)
 $ cd your_project_root
@@ -82,11 +82,11 @@ Now you should be able to see the report showing in Code Climate. Sometimes it c
 
 ## 3. Modify run_tests and make it report after each deployment
 
-When you run `rspec` without `CODECLIMATE_REPO_TOKEN`, even you have test reporter started, it won't send test report to Code Climate. In other words, you can control when to send report by giving token or not.
+When you run `rspec` without `CODECLIMATE_REPO_TOKEN`, even if you have test reporter started, it won't send test report to Code Climate. In other words, you can control when to send report by giving token or not.
 
 Modify the rspec command in `lib/capistrano/tasks/run_tests.cap`
 
-> I assume you always run complete test suit with this technique.
+> I assume you always run complete test suite with this technique.
 
 ``` diff
 # lib/capistrano/tasks/run_tests.cap
@@ -121,4 +121,4 @@ set :codeclimate_token, your_token_here
 
 Now, test will be run before every deployment and test report will be sent after that.
 
-> Note: you can put your token in `run_tests.cap` for simplicity. But I rarely commit any key or token into repostory. Instead, I put it in a git-ignored, separated config file. Than read and assign the value in `config/deploy.rb`.
+> Note: you can put your token in `run_tests.cap` for simplicity. But I rarely commit any key or token into repository. Instead, I put it in a git-ignored, separated config file. Then read and assign the value in `config/deploy.rb`.

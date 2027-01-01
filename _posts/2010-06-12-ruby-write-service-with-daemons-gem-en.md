@@ -33,7 +33,7 @@ Simplest example: test.rb
 		 end
 		end
 
-Than you can use following commands:
+Then you can use following commands:
 ``ruby test.rb [start|stop|restart|run|zap]``
 (Run 'ruby test.rb' will get command usage.)
 

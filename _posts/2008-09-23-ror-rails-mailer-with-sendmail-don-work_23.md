@@ -15,9 +15,9 @@ redirect_from:
 
 ### English
 
-the main point is the augment of sendmail setting. if you did not set the augment -i -t, the sendmail server will wait rather then send immediately. it's because the usage of sendmail server. you can search the sendmail server manual if you want.
+the main point is the argument of sendmail setting. if you did not set the argument -i -t, the sendmail server will wait rather than send immediately. it's because the usage of sendmail server. you can search the sendmail server manual if you want.
 
-by the way, if you want to use RESTful Authentication with activation. you may run into a big question about 'why did the mailer not work?'. this is one of the reason. but if it still can't work. check if you already active the observer which you can set in [config/environment.rb]. (try find those keywords: config.active_record.observers)
+by the way, if you want to use RESTful Authentication with activation. you may run into a big question about 'why did the mailer not work?'. this is one of the reasons. but if it still can't work. check if you already active the observer which you can set in [config/environment.rb]. (try find those keywords: config.active_record.observers)
 
 ### Chinese
 

@@ -11,13 +11,13 @@ comments: true
 ---
 
 
-Assume that your project directory is `~/my_project`. Using MySQL And manage you code with git. You want to deploying it to heroku and keeping working locally with MySQL. This is my solution:
+Assume that your project directory is `~/my_project`. Using MySQL And manage your code with git. You want to deploying it to heroku and keeping working locally with MySQL. This is my solution:
 
 ## Pre-requirements
 
 Download and install [heroku toolbelt](https://toolbelt.heroku.com/).
 
-After installed, you should got `heroku` command in CLI now.
+After installed, you should get `heroku` command in CLI now.
 
 cd to your project directory:
 
@@ -29,17 +29,17 @@ Login to heroku with email and password:
 
     heroku login
 
-> You might be asked to generate SSH publich key at first time login
+> You might be asked to generate SSH public key at first time login
 
-Create and rename an heroku app
+Create and rename a heroku app
 
     heroku create
     heroku rename MY_PROJECT
 
 ## Code modifications
-[Heroku provide 3 ways to use asset pipeline](https://devcenter.heroku.com/articles/rails-asset-pipeline). I currently use "compiling assets locally". It's simple but less automatically.
+[Heroku provides 3 ways to use asset pipeline](https://devcenter.heroku.com/articles/rails-asset-pipeline). I currently use "compiling assets locally". It's simple but less automatic.
 
-> Make sure your had set production environmnet correctly in local. Or you may encounter problems on running `rake … RAILS_ENV=production`.
+> Make sure you had set production environment correctly in local. Or you may encounter problems on running `rake … RAILS_ENV=production`.
 
     rake db:create RAILS_ENV=production
 
@@ -49,7 +49,7 @@ Create and rename an heroku app
     git commit -m "precompile assets"
 
 
-To keep local working with MySQL. I opened a branch for heroku depolyment called `heroku`.
+To keep local working with MySQL. I opened a branch for heroku deployment called `heroku`.
 
     git branch heroku
     git checkout heroku
@@ -70,7 +70,7 @@ Last, deploy to heroku
 
     git push heroku heroku:master
 
-> If you are pushing local `master` branch to heroku than you should use `git push heroku master`
+> If you are pushing local `master` branch to heroku then you should use `git push heroku master`
 
 ## Notes
 I like to keep heroku-related modifications to `heroku` branch. So merge frequently:

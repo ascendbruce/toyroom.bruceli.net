@@ -22,7 +22,7 @@ Create a new thread:
 		}
 		puts "main thread end"
 
-Remember, if you didn't join the thread instance. The new thread will be interrupt when the main thread ended. Try following code:
+Remember, if you didn't join the thread instance. The new thread will be interrupted when the main thread ended. Try following code:
 		puts "main thread start"
 		t1=Thread.new{
 		 sleep 5
@@ -41,7 +41,7 @@ Join the thread t1:
 		puts "main thread end"
 
 
-But if you want 2 or more threads run at the same time. Don't join right after new it:
+But if you want 2 or more threads to run at the same time. Don't join right after new it:
 		puts "main thread start"
 		t1=Thread.new{
 		 sleep 5
@@ -59,9 +59,9 @@ But if you want 2 or more threads run at the same time. Don't join right after n
 
 Exceptions
 
-If main thread throw an exception. The script will exit and print error message. But if exception in new threads. It exit only the thread and keep others running, by default. If you want they interrupt the script, than you can set t1.abort_on_exception to true.
+If main thread throws an exception. The script will exit and print error message. But if exception in new threads. It exits only the thread and keep others running, by default. If you want they interrupt the script, then you can set t1.abort_on_exception to true.
 
-But if you use t1.join or t1.value, they interrupt the script by default. Because the main thread will wait at that 2 commands. (t1.value is that return value of the thread block.)
+But if you use t1.join or t1.value, they interrupt the script by default. Because the main thread will wait at those 2 commands. (t1.value is the return value of the thread block.)
 		puts "main thread start"
 		t1=Thread.new{
 		 sleep 5
@@ -84,7 +84,7 @@ But if it throws exception on the first line in the thread block. It can throw b
 
 Variable scope
 
-In new threads can get/set and shared variables at same scope. But local variables in Thread.new {} block are not shared with other threads. And there is a special usage: Use Thread instance like hash:
+In new threads can get/set and share variables at same scope. But local variables in Thread.new {} block are not shared with other threads. And there is a special usage: Use Thread instance like hash:
 		outside = "DDDDD"
 		t1=Thread.new{
 		 puts outside # get DDDDD
@@ -97,7 +97,7 @@ In new threads can get/set and shared variables at same scope. But local variabl
 
 
 
-Hope this simple ruby multi-threading tutorial have helped you :-)
+Hope this simple ruby multi-threading tutorial has helped you :-)
 
 [Reference][2] (More detail)
 

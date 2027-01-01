@@ -27,7 +27,7 @@ A: 我想你大概還不知道，原本Windows上搭配Ctrl的組合鍵，在Mac
 
 Q: 擷取畫面，取代Print Screen的組合鍵
 A:
-Cmd+Shitf+3：截整個畫面
+Cmd+Shift+3：截整個畫面
 Cmd+Shift+4：拖曳選取一個範圍拍下來
 Cmd+Shift+4+空白鍵：游標會變相機，用那個相機去點視窗，功能類似Windows下的Alt+Print Screen
 以上三種組合都是會直接存成檔案，放在桌面。如果你希望暫存到剪貼簿，就再多按一個Ctrl。

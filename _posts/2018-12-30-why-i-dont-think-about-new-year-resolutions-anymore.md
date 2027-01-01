@@ -17,7 +17,7 @@ tags:
 
 ## 你不需要那麼多計畫
 
-新的開始可能是個不錯的動力（motivation），但也許你你不需要這樣的動力也可以達成目標，在 [A Simple Way to Actually Stick to Your Goals](https://medium.com/@jamesclear/a-simple-way-to-actually-stick-to-your-goals-and-why-you-dont-need-motivation-to-do-it-95bfc350b92f) 裡提到這個研究：
+新的開始可能是個不錯的動力（motivation），但也許你不需要這樣的動力也可以達成目標，在 [A Simple Way to Actually Stick to Your Goals](https://medium.com/@jamesclear/a-simple-way-to-actually-stick-to-your-goals-and-why-you-dont-need-motivation-to-do-it-95bfc350b92f) 裡提到這個研究：
 
 他們分了三組人，研究什麼方法會讓他們確實開始運動習慣，結果如下：
 

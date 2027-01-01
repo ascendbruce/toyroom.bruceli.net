@@ -21,12 +21,12 @@ redirect_from:
 這篇實際上是兩次演講的重點集合：
 
 - [The art of social media webniar](https://www.youtube.com/watch?v=sDGuc7G6PRs)
-- 於 2015-04-03 在 Periscope 上直撥的同樣主題短講
+- 於 2015-04-03 在 Periscope 上直播的同樣主題短講
 
 # 最佳化 Profile
 
 - 不要嘗試用大頭照講故事，大頭照要的就是大臉，而不是生活照。
-- 專程拍一張大臉照，不要只是把生活照放大再 Corp，解析度會不夠。
+- 專程拍一張大臉照，不要只是把生活照放大再 Crop，解析度會不夠。
 - 不要用正襟危坐超嚴肅的證件照，稍微側臉比較好，打光也要注意。
 - 用 Cover 照片講一個故事，例如你在演講或帶活動的照片。
 - Bio 提供一個 Tagline。
@@ -37,8 +37,8 @@ redirect_from:
 
 - 是你的基地，只貼在 Facebook 的話很容易被沖掉，再也沒有人會去看一年前的貼文，但部落格就比較會有人去看舊文。
 - 要能夠充分控制部落格 HTML 樣版
-  - 能選擇要的 `og:image` 或 pintrest 主要圖片等，許多 BSP 並沒辦法做到，只能依賴自動爬，很不可靠。
-  - Pintrest 的 Repin 機制天生就容易讓舊文重炒，但是要參考文件設定，否則他圖片會亂抓，如果 pin 個五六次才能抓到預期的圖片的話，使用者會放棄。
+  - 能選擇要的 `og:image` 或 Pinterest 主要圖片等，許多 BSP 並沒辦法做到，只能依賴自動爬，很不可靠。
+  - Pinterest 的 Repin 機制天生就容易讓舊文重炒，但是要參考文件設定，否則他圖片會亂抓，如果 pin 個五六次才能抓到預期的圖片的話，使用者會放棄。
 - 簡單來說，你應該自己架 Wordpress 或 Jekyll 之類的。
 
 > 延伸閱讀：[5個你不該只經營臉書的理由，特別是第6個](http://www.inside.com.tw/2015/04/02/5-reasons-not-only-facebook)。

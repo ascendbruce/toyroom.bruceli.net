@@ -1,6 +1,6 @@
 ---
 layout: post
-title: workshp 的斷線備案 - 離線 bundle install
+title: workshop 的斷線備案 - 離線 bundle install
 published: true
 date: 2014-10-05 02:50
 tags:

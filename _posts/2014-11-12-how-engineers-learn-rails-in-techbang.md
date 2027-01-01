@@ -35,7 +35,7 @@ T客邦長期都使用 XDite 的教材 [Rails 101](https://leanpub.com/rails-101
 
 公司會要求的只有上述 Rails 101 的練習，其他的就只能看個人願意花多少時間學習/練習了。
 
-所以觀看線上教學、閱讀 tutorial 或官方文件等都都是要自己去安排的。不過公司會補助一些線上課程的費用，例如 Code School, RailsCast, TeaLeaf 等。就算不在目前補助範圍內的，有需要的話也可以談。
+所以觀看線上教學、閱讀 tutorial 或官方文件等都是要自己去安排的。不過公司會補助一些線上課程的費用，例如 Code School, RailsCast, TeaLeaf 等。就算不在目前補助範圍內的，有需要的話也可以談。
 
 另外就是工程師之間都會互相丟好文章連結、推薦不錯的書籍或 Leanpub 電子書等。最近復活的 [Techbang 技術部 粉絲頁](https://www.facebook.com/techonrails) 前 20 幾則文章基本上都是從頻道紀錄裡撈出來貼的。
 

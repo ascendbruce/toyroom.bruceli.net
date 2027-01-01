@@ -25,8 +25,8 @@ redirect_from:
 
 但是翻了記錄卻找不到哪裡可以買，於是 google 搜尋找到這篇嗎？
 
-答案是：[掏寶 TEENJOYAKA 的賣場](https://world.taobao.com/item/553258392812.htm?spm=a21wu.11804641.1.9)
+答案是：[淘寶 TEENJOYAKA 的賣場](https://world.taobao.com/item/553258392812.htm?spm=a21wu.11804641.1.9)
 
-除此之外，只要在掏寶搜尋「伸出圓手 鼠標墊」甚至「伸出援手 鼠標墊」都可以找到類似的周邊，只是品質可能沒有 TEENJOYAKA 的好。
+除此之外，只要在淘寶搜尋「伸出圓手 鼠標墊」甚至「伸出援手 鼠標墊」都可以找到類似的周邊，只是品質可能沒有 TEENJOYAKA 的好。
 
 雖說把這個畫面做成滑鼠墊 TEENJOYAKA 可能是原創，但跟哆啦A夢官方是兩回事。購買的時候風險自負。

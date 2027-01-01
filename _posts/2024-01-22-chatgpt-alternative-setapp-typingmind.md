@@ -53,7 +53,7 @@ ChatGPT Plus 訂閱費不便宜 (US$20/mo)
 <blockquote class="hightlight">
   <b>如果你還沒註冊過 Setapp，歡迎使用 <a href="https://setapp.sjv.io/c/5130946/1857409/5114">我的推薦連結</a> 註冊訂閱！</b>
 
-  利益揭露: 你訂閱的話我會得到一些分潤，不過都以上是我真心推薦。其實我是先寫到這裡才想到應該插個 AP 連結、才去申請的 XD...
+  利益揭露: 你訂閱的話我會得到一些分潤，不過以上都是我真心推薦。其實我是先寫到這裡才想到應該插個 AP 連結、才去申請的 XD...
 </blockquote>
 
 如果不喜歡訂閱模式，想買斷（長期省錢）的話，TypingMind 本身可以用 US$39\~79 買斷 (越貴的方案功能越多)，差不多是 ChatGPT 訂 2\~4 個月而已，就算假設一年後使用 AI 的方式會完全顛覆好了，能用一年也是划算的。而且很多人甚至在這之前都已經續訂 ChatGPT 超過 4 個月了，只是把接下來的續訂金移過去，從這個角度看也可以是划算的選擇。
@@ -71,7 +71,7 @@ ChatGPT Plus 訂閱費不便宜 (US$20/mo)
 其他缺點
 
 - ChatGPT 的最新功能的支援度、high demand 時候的穩定度、對話的優化程度，可能跟官方有差距。
-- Setapp GTP-4 雖然有免費 quota，但目前觀察有極高機率遇到 timeout error，改用自己的 OpenAI API 付費 token 就比較少問題，所以時不時要切換並重試。
+- Setapp GPT-4 雖然有免費 quota，但目前觀察有極高機率遇到 timeout error，改用自己的 OpenAI API 付費 token 就比較少問題，所以時不時要切換並重試。
 - 沒有手機 app。typingmind.com 本身可以用瀏覽器開、可以加到 homescreen 當 app 用，但 mac 跟手機之間的 cloud sync 就變成很頭大的問題：
   - cloud sync 功能目前還是 beta，不知道可不可靠
   - 我不太想再多讓一個第三方儲存我的資料

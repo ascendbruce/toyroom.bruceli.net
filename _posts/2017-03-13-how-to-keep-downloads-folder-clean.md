@@ -41,7 +41,7 @@ redirect_from:
 > ⚠️ 安裝這個工具前、你應該先完全清空 Downloads folder，你可以開一個 Downloads-backup 資料夾，把現有的檔案全部移進去即可。要不然它一執行就會把現有的東西全部丟到垃圾桶。
 
 1. 打開 Terminal (終端機) app
-2. 貼上入這行指令並按 Enter 就會安裝：
+2. 貼上這行指令並按 Enter 就會安裝：
 
 ```bash
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/ascendbruce/downloads-folder-cleaner/master/install.sh)"
@@ -54,7 +54,7 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/ascendbruce/downloads-fold
 這個 solution 的想法其實很單純，但一開始可能會不習慣，它基於以下的假設：
 
 1. Downloads 資料夾本身是個暫存資料夾，大部分的下載檔案打開來看完、安裝完就沒用了，不需要留存
-2. 對於重要檔案，本來就應該有適當的歸檔位置，例如例如放進 Dropbox、iCloud Drive、備份到或外接硬碟、甚至[加密封存到另一個雲端]({% link _posts/2018-03-26-backup-cloud-archive-external-hard-drives.md %})
+2. 對於重要檔案，本來就應該有適當的歸檔位置，例如放進 Dropbox、iCloud Drive、或備份到外接硬碟、甚至[加密封存到另一個雲端]({% link _posts/2018-03-26-backup-cloud-archive-external-hard-drives.md %})
 3. 所以需留存的下載檔案，下載完成後要「立刻」移到適當的歸檔位置，否則會被丟進垃圾桶（雖然你可以從系統垃圾桶挖回來）
 
 如此一來，你會被迫養成立即歸檔的好習慣，但因為本來就必須移到歸檔的位置，整個流程沒有額外工，只是提早做。同時你就不用去想「整理 Downloads 資料夾」這件事，因為最慢 48 小時後就會被自動丟進垃圾桶。
@@ -86,7 +86,7 @@ killall SystemUIServer
 
 有時候歸檔的最終位置是外接硬碟，但硬碟可能沒帶出門，或就是懶得接，想等到下一次一起 copy。
 
-我現在的做法是會有一個暫存資料夾，以免留在 Downloads 資料會被自動清空。而在暫存區裡的至少都是挑選過、確定要留存的檔案，所以不至於堆積到超過負荷。
+我現在的做法是會有一個暫存資料夾，以免留在 Downloads 的資料會被自動清空。而在暫存區裡的至少都是挑選過、確定要留存的檔案，所以不至於堆積到超過負荷。
 
 ### 有沒有缺點？
 
@@ -97,7 +97,7 @@ killall SystemUIServer
 3. 有時候不知道為什麼就是有零星無法自動刪掉的檔案（我自己使用 5 年以來，大概遇到 5 次以內）
 4. 有時候會因為 mac 系統更新等原因整個 script 無法運作，有時候真的不太知道為什麼
 
-除了第 1 點是系統音效的關係，其他幾理論上是可以修正的，熟悉 AppleScript 的朋友歡迎來 contribute 🙏
+除了第 1 點是系統音效的關係，其他幾點理論上是可以修正的，熟悉 AppleScript 的朋友歡迎來 contribute 🙏
 
 ### 為什麼是 11pm 執行、Date Added 以 24 小時為界線？
 

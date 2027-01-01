@@ -30,7 +30,7 @@ image: /images/posts/2018-05-24-zhuyin-input-settings.png
 
 ## 1. General > Spacebar > 改成 Display Candidate Window
 
-個人覺得比另外兩種選項都來的順手，敲空白鍵比按↓選字來得順，也不用連按五下才能開啟選字選單。
+個人覺得比另外兩種選項都來得順手，敲空白鍵比按↓選字來得順，也不用連按五下才能開啟選字選單。
 
 ## 2. Candidate Selection Keys 改成 asdfzxcv ⭐ 超推薦
 

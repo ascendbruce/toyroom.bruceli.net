@@ -47,7 +47,7 @@ comments: true
 * [SelfControl](http://selfcontrolapp.com/) (Mac App)
 * [StayFocusd](https://chrome.google.com/webstore/detail/stayfocusd/laankejkbhbdhmipfmgcngdelahlfoji?hl=en-US) (Chrome Extension)
 
-這兩個都是可以封鎖指定網站的工具 (eg. 檔掉消耗太多時間的 facebook)，但需注意封鎖 facebook 後，開發 facebook api 相關功能會異常。這兩者封鎖的範圍跟暫時繞過的難易度都不一樣，想使用的人就自己嘗試一下。
+這兩個都是可以封鎖指定網站的工具 (eg. 擋掉消耗太多時間的 facebook)，但需注意封鎖 facebook 後，開發 facebook api 相關功能會異常。這兩者封鎖的範圍跟暫時繞過的難易度都不一樣，想使用的人就自己嘗試一下。
 
 ## 更多優質部落格 p.74
 

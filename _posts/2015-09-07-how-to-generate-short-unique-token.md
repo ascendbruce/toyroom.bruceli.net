@@ -16,7 +16,7 @@ excerpt: 為每個 Records 產生不重複亂數 token 是很常見的需求，�
 
 為每個 Records 產生不重複亂數 token 是很常見的需求，一個常見的解法是使用 UUID，原則上就可確保不重複。但有時候會有「既要短、又要保證不重複」的需求，例如訂單編號（不希望外人可以透過自動遞增的 id 得知訂單量、但又要能透過電話唸給客服）。
 
-有寫過一點 Rails 的人可能馬上就會想到在 Model 加個 `validates :short_token, uniqueness: true` 並在碰撞的時候用迴圈嘗試重新幾次，但這其實是不保險的：兩個 requests 同時發生的話會 [race condition](https://en.wikipedia.org/wiki/Race_condition#Critical_and_non-critical_race_conditions)。
+有寫過一點 Rails 的人可能馬上就會想到在 Model 加個 `validates :short_token, uniqueness: true` 並在碰撞的時候用迴圈重新嘗試幾次，但這其實是不保險的：兩個 requests 同時發生的話會 [race condition](https://en.wikipedia.org/wiki/Race_condition#Critical_and_non-critical_race_conditions)。
 
 > 這不保險的程度依照你的流量而定，網站流量很小的話可能前幾個月都不會遇到這種問題，但最好一開始就考慮進來，畢竟這種 token 欄位通常都很重要，一旦發生重複會有很麻煩的問題（業務會出包之類的）。
 
@@ -108,7 +108,7 @@ DETAIL:  Key (short_token)=(SecureRandom.hex(3)) already exists.
 
 如果你的 model 上線第一天就會有這個亂數 token 機制的話，你可能不需要這個，改成 `uniqueness: true` 應該就可以了。
 
-但如果你有現有 records，那 uniqueness validator  加下去以後，short_token == `nil` 的 records 都會違反此檢查，意味著及使你沒有弄壞其他欄位，嘗試 `.save` 時仍然會炸在這裡。我為了 deploy 與跑 data migrate 的空窗期的考量，一開始先在這邊加上 `allow_nil`，之後其實可以拿掉。
+但如果你有現有 records，那 uniqueness validator  加下去以後，short_token == `nil` 的 records 都會違反此檢查，意味著即使你沒有弄壞其他欄位，嘗試 `.save` 時仍然會炸在這裡。我為了 deploy 與跑 data migrate 的空窗期的考量，一開始先在這邊加上 `allow_nil`，之後其實可以拿掉。
 
 之前還在想是否會因為 `after_create` 發生兩個 records 同時是 `nil` 的狀況？但思考 & 嘗試過後結論應該是沒有問題，因為整個 create 是自動被 rails 包在 transaction 裡的，commit 的時候也意味著已經拿到 token 了。如果有錯請糾正我。
 
@@ -131,7 +131,7 @@ DETAIL:  Key (short_token)=(SecureRandom.hex(3)) already exists.
 
 ## Bonus 2: 如何比較其效果
 
-1. 開一個 rails 專案，在 localhost 準備好 produciton 環境
+1. 開一個 rails 專案，在 localhost 準備好 production 環境
 2. 寫一個簡單的 API，且總是嘗試塞同樣的 token
 3. `RACK_ENV=production puma` (當然要先裝好)
 4. 用以下 script 生 multi threads 去打那個 API

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: ubuntu 11.10 設定Syngergy (軟體KVM) 一擊必殺秘技
+title: ubuntu 11.10 設定Synergy (軟體KVM) 一擊必殺秘技
 published: true
 date: 2011-11-02 17:39
 tags: []
@@ -13,7 +13,7 @@ redirect_from:
 ---
 
 
-Syngergy How to 軟體KVM
+Synergy How to 軟體KVM
 
 步驟1：
 QuickSynergy 要先安裝。 伺服器及Client 端都要安裝.透過software center 安裝就可以了
@@ -135,8 +135,8 @@ while [ $(pgrep -x synergyc) ]; do sleep 0.1; done
 請注意你的防火牆是否有放行
 Be sure to replace  with the host name or IP address of the computer running synergys.
 
-記得關閉自動登入帳號.因為這會造成問題. 不然請你把 /etc/gdm/Init/Default 裏相關Syngergy的設定給移除掉
-若你己經遭到不幸了。畫面被卡住無法登入到xwindows 請你爽快的按下CTRL-ALT-F1 登入再把底下綠色部份的標示給
+記得關閉自動登入帳號.因為這會造成問題. 不然請你把 /etc/gdm/Init/Default 裏相關Synergy的設定給移除掉
+若你已經遭到不幸了。畫面被卡住無法登入到xwindows 請你爽快的按下CTRL-ALT-F1 登入再把底下綠色部份的標示給
 移除掉
 
 NOTE: If your system has been configured to login automatically, this step may cause ubuntu to hang right before going to the desktop. If this is the case, remove these lines from /etc/gdm/Init/Default and everything should work properly. If your system is hanging at this stage, you can hit CTRL-ALT-F1 to login through command line and edit this file.(Tested on 10.04LTS Lucid Lynx)

@@ -13,11 +13,11 @@ comments: true
 <a href="{% link _posts/2011-12-02-tutorial-how-to-install-lslplus.md %}" class="lang-btn">TW</a>
 
 
-LSL stands for Lindin Script Language. [There are some alternative editors][1].
+LSL stands for Linden Script Language. [There are some alternative editors][1].
 
 = = = = = =
 
-This tutorial is for lslplus, but now this project is deprecated. A folk project [lslforge][2] is recommended.
+This tutorial is for lslplus, but now this project is deprecated. A fork project [lslforge][2] is recommended.
 
 1. Install and Open up Eclipse IDE. If you're going to code LSL only. Please download "Eclipse IDE for C/C++ Developers" version.
 
@@ -31,7 +31,7 @@ This tutorial is for lslplus, but now this project is deprecated. A folk project
 
 4. Paste the URL to the "Work with" and press [Enter]
 
-5. After a while, It will shows up a message: There are no categorized items.
+5. After a while, It will show up a message: There are no categorized items.
 
 ***** Important *****
 

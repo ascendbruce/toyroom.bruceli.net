@@ -120,7 +120,7 @@ redirect_from:
 
 特殊點
 
-* 這家廠商有出 [Calendar 5](https://itunes.apple.com/us/app/calendars-5-event-task-manager/id697927927?mt=8) 這套 App，是個行事曆+代辦事項清單的 App，介面比內建的好，同步也快，自從限免期間下載到後，就很少開內建的 Calendar 跟 Reminder 了。
+* 這家廠商有出 [Calendar 5](https://itunes.apple.com/us/app/calendars-5-event-task-manager/id697927927?mt=8) 這套 App，是個行事曆+待辦事項清單的 App，介面比內建的好，同步也快，自從限免期間下載到後，就很少開內建的 Calendar 跟 Reminder 了。
 * 不過 Document 5 性質感覺比較像是公務用，因此 OUT 了。
 * 這個 App 可以抓取 iCloud drive 裡的檔案，因此我也試著傳一個檔案上 iCloud drive，速度非常慢… 卡在 80% 超久的。
 

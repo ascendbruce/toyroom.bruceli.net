@@ -91,11 +91,11 @@ image: /images/posts/2018-12-31-diary-2018-december/1_M7jSvF-No_X6EH-v5ZVK7g@2x.
 
 ## Anker soundcore Spirit X
 
-除了行動電源推不動外，還有一個問題：這代 iPad Pro 的拿掉 Lightning 孔了，我慣用的 JBL Reflect Aware 防水 Lightning 運動耳機變成無用武之地，只好去買了條藍牙耳機替代。
+除了行動電源推不動外，還有一個問題：這代 iPad Pro 拿掉 Lightning 孔了，我慣用的 JBL Reflect Aware 防水 Lightning 運動耳機變成無用武之地，只好去買了條藍牙耳機替代。
 
 ![Anker soundcore Spirit X]({% link /images/posts/2018-12-31-diary-2018-december/1_S8sQdXRY4c84MBocNG5mEg.jpg %})
 
-選這支的原因是防水防汗+被動隔音+ Bluetooh 5.0，因為我的主要使用情境是在健身房看動畫、但不想被健身房內播放的電音歌曲干擾（這也是為什麼我前一支是 JBL Relfect Aware，防水防汗+主動抗噪+有線）。
+選這支的原因是防水防汗+被動隔音+ Bluetooth 5.0，因為我的主要使用情境是在健身房看動畫、但不想被健身房內播放的電音歌曲干擾（這也是為什麼我前一支是 JBL Reflect Aware，防水防汗+主動抗噪+有線）。
 
 我基本上不喜歡藍牙耳機，因為 lag 跟斷線問題還是沒辦法根絕。雖說 BT 5.0 應該會比較好，可能從 works 99.5% of time 改善到 works 99.9% of time，但有線的話可以 works 100% of the time 啊！為什麼我非得忍受耳機有時不 work 呢？
 
@@ -119,17 +119,17 @@ image: /images/posts/2018-12-31-diary-2018-december/1_M7jSvF-No_X6EH-v5ZVK7g@2x.
 
 選 mac mini 的原因是，我之前就幾乎都把筆電當桌機用，後來電池退化後更沒辦法帶出去用（一下就沒電了），所以實質上已經是桌機了。加上最近幾代的 MacBook 設計問題一大堆，我就想：為何不買 mac mini 就好呢？
 
-所以就付諸實踐了。而且因為前一台也用 7 年了，當然也有早有購買的預算。
+所以就付諸實踐了。而且因為前一台也用 7 年了，當然也早有購買的預算。
 
-## 撿到便宜二手 Bose Compainon 20 電腦喇叭
+## 撿到便宜二手 Bose Companion 20 電腦喇叭
 
-![Bose Compainon 20]({% link /images/posts/2018-12-31-diary-2018-december/1_Ix3Mr35l1YdOUHV6XyLS3w.jpg %})
+![Bose Companion 20]({% link /images/posts/2018-12-31-diary-2018-december/1_Ix3Mr35l1YdOUHV6XyLS3w.jpg %})
 
 再回到音樂相關產品，之前有過一台 Focal XS Book，但後來音量旋鈕壞了，不想自己處理、就賣掉了。後來就一直在找替代品，心目中的第一名其實是 Genelec 的主動式監聽喇叭，但畢竟貴且以後若要搬回台灣也沒辦法帶回去用（因為電壓不可調），所以最後還是買了簡單的產品。
 
-新加坡定價 S$399，我撿到二手 S$150，非常劃算，唯一的問題就是旋扭的橡皮已經開始發黏了。雖然網路上有處理方法，但終究還是一時的，我覺得貼一層 3M 膠帶比較直接。
+新加坡定價 S$399，我撿到二手 S$150，非常劃算，唯一的問題就是旋鈕的橡皮已經開始發黏了。雖然網路上有處理方法，但終究還是一時的，我覺得貼一層 3M 膠帶比較直接。
 
-其實論聲音我喜歡 Focal XS Book 多一點，但那個旋扭的耐用度實在太讓人灰心了。
+其實論聲音我喜歡 Focal XS Book 多一點，但那個旋鈕的耐用度實在太讓人灰心了。
 
 ## 對照辦公桌 setup
 
@@ -150,6 +150,8 @@ image: /images/posts/2018-12-31-diary-2018-december/1_M7jSvF-No_X6EH-v5ZVK7g@2x.
 
 忘記在哪裡看到的文章推薦的撇步：把所有人都 unfollow（但保持 friend），這樣你不由自主打開 Facebook 後也沒東西可以看，就會覺得無聊，漸漸的就脫離 Facebook 的控制了。
 
-實踐以後，我的 Facebook 時間確實驟減（但其他分心網站稍有增加）。可是跟大家動態更新脫節的感覺其實不是很好（這也是為什麼「刪除 Facebook 帳號」那麼難做到），雖然想到某個朋友的時候還是可以去對方牆上看一下，但我很確定我一定錯過了一些我有興趣的話題。可是同時我也不想改回去，因為脫離 Facebook 控制的利應該是大於弊，所以我目前還在爭扎中。
+實踐以後，我的 Facebook 時間確實驟減（但其他分心網站稍有增加）。可是跟大家動態更新脫節的感覺其實不是很好（這也是為什麼「刪除 Facebook 帳號」那麼難做到），雖然想到某個朋友的時候還是可以去對方牆上看一下，但我很確定我一定錯過了一些我有興趣的話題。可是同時我也不想改回去，因為脫離 Facebook 控制的利應該是大於弊，所以我目前還在掙扎中。
 
 你用什麼方式控制自己的 Facebook 時間呢？歡迎留言分享。
+
+{% include series_for_label.md label_name = "lifeupdates" %}

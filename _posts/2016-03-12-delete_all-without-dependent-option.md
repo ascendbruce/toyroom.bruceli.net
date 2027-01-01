@@ -74,7 +74,7 @@ DEVELOPMENT [14] rails101(main)> @group.group_users.method(:delete_all).source_l
 * 如果沒給 `dependent` option 的話，會使用 default strategy
 * `has_many` 的 default strategy 是 nullify
 
-也就是這個案例的狀況，因為原文提到 "要達成這個bug首先要把 has_many 的 dependent 參數拿掉"，且其 source code 的該 association 並未指定為 `has_many :through` (雖然照這幾個 tables 的開法應該是想要做 `has_many_and_belongs_to` 或 `has_many :through`？)
+也就是這個案例的狀況，因為原文提到 "要達成這個bug首先要把 has_many 的 dependent 參數拿掉"，且其 source code 的該 association 並未指定為 `has_many :through` (雖然照這幾個 tables 的開法應該是想要做 `has_and_belongs_to_many` 或 `has_many :through`？)
 
 點進去 [Blame 介面](https://github.com/rails/rails/blame/a419a4d9ade48e777166ff956dd7bb24e37b2181/activerecord/lib/active_record/associations/collection_proxy.rb#L442)，找到以下幾個相關 commits：
 

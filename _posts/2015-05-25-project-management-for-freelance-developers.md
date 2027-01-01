@@ -37,7 +37,7 @@ excerpt: 最近在 Learnable 網站修了一門課 Project Management for Freela
 * 避免 scope creep (客戶把追加功能當加水免錢似的)
   * 要制訂許多防衛原則，例如若因為客戶方太晚回應導致時程拖延，延長的時數將會變成更高的鐘點費等，這些事情值得你花錢請律師
   * 討論後要寄 email 把你理解的內容跟客戶確認，確認後才實作
-  * 減少 stakeholders，不然你一言我一句，email 一個一個提供建議就沒完沒了了
+  * 減少 stakeholders，不然你一言我一語，email 一個一個提供建議就沒完沒了了
   * 不過當 project 所有問題都要經過同一個人的時候，那個人可能成為瓶頸（老是很慢回信），也是要避免的問題
 * 讀這篇文章: http://www.ndoherty.com/effective-email-communication/
 * 記得要留處理雜事的時間，例如接洽客戶、提案、處理發票等，因為在公司工作的時候通常這些事不需要你做

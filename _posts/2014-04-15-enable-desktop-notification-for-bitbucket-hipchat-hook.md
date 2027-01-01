@@ -8,7 +8,7 @@ category:
 comments: true
 
 ---
-Althought there is no checkbox for room notify. We can enable desktop notification by editing the API URL.
+Although there is no checkbox for room notify. We can enable desktop notification by editing the API URL.
 
 ## To enable desktop notification:
 

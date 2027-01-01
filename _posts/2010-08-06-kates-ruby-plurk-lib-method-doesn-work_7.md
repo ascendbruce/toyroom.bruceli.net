@@ -21,7 +21,7 @@ Add following code before you new a Plurk::Client
 		 end
 		end
 
-This is because that the API path is /API/Alerts/addAllAsFriend**s** not /API/Alerts/addAllAsFriend. The [code][3] shows that they amiss lost the ending 's'. And I will contact them to fix this.
+This is because the API path is /API/Alerts/addAllAsFriend**s** not /API/Alerts/addAllAsFriend. The [code][3] shows that they amiss lost the ending 's'. And I will contact them to fix this.
 
 [2]: http://github.com/kates/plurk
 [3]: http://github.com/kates/plurk/blob/master/lib/plurk.rb

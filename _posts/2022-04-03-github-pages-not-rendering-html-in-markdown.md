@@ -41,4 +41,4 @@ Note that when running `jekyll serve` locally, it may show the following warning
 
 Which is fine, you can ignore it.
 
-Hope this help.
+Hope this helps.

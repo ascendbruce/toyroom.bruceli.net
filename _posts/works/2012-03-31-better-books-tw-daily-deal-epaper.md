@@ -20,9 +20,9 @@ image: https://lh6.googleusercontent.com/-eWLoyIVHA94/UcW_q-cNffI/AAAAAAAABW0/nA
 ## 主要組成
 
 * 前台、每日特價書 RSS feed
-* 後台（訂閱者列表、Remider 預約狀況、每日特價書銷售狀況記錄）
+* 後台（訂閱者列表、Reminder 預約狀況、每日特價書銷售狀況記錄）
 * 爬博客來66折資訊的 Bot
-* Email 寄送（訂閱確認信、週報、Remider）
+* Email 寄送（訂閱確認信、週報、Reminder）
 
 ## 使用工具
 

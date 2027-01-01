@@ -173,7 +173,7 @@ table User.select([:id, :email, :xxx_count]).where("xxx_count > 100"), :markdown
 | 1694  |  nihao@example.com         | 300        |
 ```
 
-有時候要匯出符合某種條件的 uesr 的帳號資料、並回在 issue tracking system 上之類的，利用這個功能可以節省很多排版時間。
+有時候要匯出符合某種條件的 user 的帳號資料、並回在 issue tracking system 上之類的，利用這個功能可以節省很多排版時間。
 
 至於 [hirb-unicode](https://github.com/miaout17/hirb-unicode) 是處理全形字對齊用的，身在中文環境，這個免不了要一起裝。
 

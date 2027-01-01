@@ -34,7 +34,7 @@ redirect_from:
 		sudo apt-get install openssh-server
 
 ＊vim基本操作
-接下來很多都要透過vim修改，被圖型介面寵壞的人...w...最少要知道以下的東西：
+接下來很多都要透過vim修改，被圖形介面寵壞的人...w...最少要知道以下的東西：
 
 * vim開檔案以後，還不能輸入，要按i鍵進入編輯模式
 * 離開編輯模式按Esc

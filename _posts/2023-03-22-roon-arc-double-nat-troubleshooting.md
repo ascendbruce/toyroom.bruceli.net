@@ -37,7 +37,7 @@ ISP 提供的數據機基本上都同時有以上功能。數據機 modem 也有
 然後
 
 1. 找到 UPnP 這個功能，並啟用
-2. 找到 Port fowarding 這個功能，把 Roon core 的 IP 跟 port 加入到清單裡，內部外部 port 填一樣的就可以，這邊的服務名稱其實可以隨便打，自己認得出來就好
+2. 找到 Port forwarding 這個功能，把 Roon core 的 IP 跟 port 加入到清單裡，內部外部 port 填一樣的就可以，這邊的服務名稱其實可以隨便打，自己認得出來就好
 
 設定的時候除了 port 跟內部 IP，注意一下畫面上是否有網路介面的選項，以我的設備 (Nokia G-040W-Q) 為例，我需要設定在 `WAN1/ppp0.1` 介面才會成功，因為那是我連到 internet 實際用的介面。
 
@@ -72,7 +72,7 @@ IP 分享器後面的每個設備會有個內部 IP （通常會長得像 `192.1
    - 另一個不推薦的原因是，現在的數據機設定起來很複雜，如果改到搞砸了、改到無法挽回、需要重設的話，可能會需要打電話求救 ISP 才有辦法解決
    - 理論上來說，這個方法的音質上限比較高，原因是你把大部分運算交給「自己買的 Router」做，這台你可以買品質口碑較好的（例如 Netgear, UniFi, Cisco 等），反觀「ISP提供的數據機」基本上就是大量提供的便宜貨
 2. **「自己買的 Router」改成 AP mode** （我最終的解法是這個）
-   - 「自己買的 Router」插到「ISP提供的數據機」身上當 WIFI 天線用的概念，此時所以透過第二層 IP 分享器連線的設備其實是在同一層網路，DHCP 還是「ISP提供的數據機」在負責
+   - 「自己買的 Router」插到「ISP提供的數據機」身上當 WIFI 天線用的概念，此時透過第二層 IP 分享器連線的設備其實是在同一層網路，DHCP 還是「ISP提供的數據機」在負責
    - 「自己買的 Router」的一些進階功能會無法使用，因為它現在其實是「ISP提供的數據機」的延伸而已
    - 萬一搞砸了，大不了就裝置重設然後再設定成一樣的 WIFI SSID 即可，裝置會自動恢復連線
 3. **兩層都設定 port forwarding**
@@ -92,19 +92,19 @@ IP 分享器後面的每個設備會有個內部 IP （通常會長得像 `192.1
 
 解決了 Double NAT 問題後，就回到狀況A，設定外層 router 的 UPnP 跟 port forward 後，應該就完全打通了。
 
-總得來說，Double NAT 的解法 1 跟 2 是最可行的，雖然 Roon 官方推薦解法 1，但我自己是靠解法 2 才打通。
+總的來說，Double NAT 的解法 1 跟 2 是最可行的，雖然 Roon 官方推薦解法 1，但我自己是靠解法 2 才打通。
 
 > ### 2025-07-14 補言：後來我用解法 1 成功了
 >
 > 以下是以我的設備（Nokia G-040W-Q）的設定經驗。經進一步研究（感謝 AI 幫助）與實驗，確認了方法 4 = 方法 1。
 >
-> 1. 最重要的是取得 PPPoE 帳號密碼。帳碼卡遺失的話，透過實體連線、進入 moden 的後台以後，用 inspect 把 password input 改成 text 就可以看到
+> 1. 最重要的是取得 PPPoE 帳號密碼。帳碼卡遺失的話，透過實體連線、進入 modem 的後台以後，用 inspect 把 password input 改成 text 就可以看到
 > 2. 把自備 WIFI 分享器改成 router mode，並輸入 PPPoE 撥接密碼
 > 3. 從 WAN service 裡確認 Bridge 是否有啟用，我這台的 IPoE, PPPoE, Bridge 三個模式同時都是打開的
 > 4. 把 WAN service > PPPoE 的帳號或密碼故意打錯，確保他不通、以免衝突
 > 5. 回到自備 WIFI 分享器上，設定 UPnP, port forward
 
-如果覺得以上的建議覺得還不夠細節、難以參考，推薦閱讀 Roon 官方的 troubleshooting 文章，其實寫得相當清楚明白:  [Port Forwarding Troubleshooting](https://help.roonlabs.com/portal/en/kb/articles/port-forwarding-troubleshooting)
+如果覺得以上的建議還不夠細節、難以參考，推薦閱讀 Roon 官方的 troubleshooting 文章，其實寫得相當清楚明白:  [Port Forwarding Troubleshooting](https://help.roonlabs.com/portal/en/kb/articles/port-forwarding-troubleshooting)
 
 唯一的問題是文章是英文的，雖然遠水救不了近火，但如果想要學到基本可看懂、不求文學造詣高的話，歡迎參考我們公司跟以琳老師合作推出的熱銷英文課程： [多益只是想考600分｜英文弱底 79 天多益達標訓練營](https://shop.wordup.com.tw/en/product/490)
 

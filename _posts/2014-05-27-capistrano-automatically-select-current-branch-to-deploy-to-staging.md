@@ -20,7 +20,7 @@ set :rails_env, "staging"
 # ...
 ```
 
-我們團隊使用 [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html)，常常會 deploy 非 master 的 branch 到 staging 上。照上面的 config 設定，要麻把 `staging` branch reset 到目前的 commit (很麻煩)，不然就是把 `set :branch` 改成當前的 branch 名稱、但不 commit。
+我們團隊使用 [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html)，常常會 deploy 非 master 的 branch 到 staging 上。照上面的 config 設定，要嘛把 `staging` branch reset 到目前的 commit (很麻煩)，不然就是把 `set :branch` 改成當前的 branch 名稱、但不 commit。
 
 但即使如此，還是很麻煩，而且有時候會忘記改。
 
@@ -52,6 +52,6 @@ set :rails_env, "staging"
 
 這個技巧在 capistrano 2 跟 3 都適用。
 
-2014-09-29 更新：Capistrano 不知道從何開始範例檔有以下的 code，與上面取得 branch 名稱的解法意思差不多，但使用 `chomp` 的確是比較好的習慣。
+2014-09-29 更新：Capistrano 不知道從何時開始範例檔有以下的 code，與上面取得 branch 名稱的解法意思差不多，但使用 `chomp` 的確是比較好的習慣。
 
     proc { `git rev-parse --abbrev-ref HEAD`.chomp }.call

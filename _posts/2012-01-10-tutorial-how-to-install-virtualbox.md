@@ -11,7 +11,7 @@ redirect_from:
 ---
 
 
-[Device > Install Guest Additions] to download guest OS additions zip. Then exact to a folder.
+[Device > Install Guest Additions] to download guest OS additions zip. Then extract to a folder.
 
 In that folder, run:
 
@@ -23,7 +23,7 @@ If you got an error on "build main" section with a message about KERN_DIR. Try:
 
 And run again:
 ``./VBoxLinuxAdditions.run``
-Now you should get all "OK". Reboot client OS again. Now the additions should take placed.
+Now you should get all "OK". Reboot client OS again. Now the additions should take place.
 
 If still not work, this is further problem shooting teach: [How to install VBox Guest Additions on CentOS 5.6-No Problem][1]
 

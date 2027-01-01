@@ -27,7 +27,7 @@ diff 大就較難全面看清，更不用說不同的事情混在同一個 PR �
 
 **都是相關變動，但規模大**
 
-通常已經採用 feature branch 的團隊很容易推動 epic branch：相關的 feature branch merge 進 epic branch，此時進行 code reivew，最後才把 epic merge 進 master branch。不過最後的 merge 的 resolve conflicts 跟 QA 測試要多注意。（根據不同團隊的 git branching 策略，這個的做法細節會有所不同）
+通常已經採用 feature branch 的團隊很容易推動 epic branch：相關的 feature branch merge 進 epic branch，此時進行 code review，最後才把 epic merge 進 master branch。不過最後的 merge 的 resolve conflicts 跟 QA 測試要多注意。（根據不同團隊的 git branching 策略，這個的做法細節會有所不同）
 
 另一種方法是逐步追加修改，例如不影響現有功能的前提下，把 db 欄位開好、model/service/command 邏輯、unit test 寫好就進 master，再用另一個 PR 套用到 API 或 view 上。必要的話，也可使用 feature toggle 機制。
 
@@ -110,6 +110,6 @@ do_something(
 
 # 結論
 
-其實這些都是相對小事，尤其是 coding style 什麼的，真的沒有那麼大的差別，不會改變公司的成敗，但如果有在承平時期導入成功的話，還是比較看順眼、顧眼睛的。
+其實這些都是相對小事，尤其是 coding style 什麼的，真的沒有那麼大的差別，不會改變公司的成敗，但如果有在承平時期導入成功的話，還是比較看得順眼、顧眼睛的。
 
 至於「避免一個 PR 做太多事」就有比較重要一點，這也是為了你的同事著想，請不要醞釀很久突然給出一個超大 PR，那種很難 review、也容易漏看。

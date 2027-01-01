@@ -36,7 +36,7 @@ Pixme 的使用者支援論壇，以及張貼由官方提供的教學、小技�
 ## 其他資訊
 
 * LOC 340 (只算改寫的部分)
-* 第一次貢獻 commit 到 open source proejct: [PR #383](https://github.com/radar/forem/pull/383), [PR #406](https://github.com/radar/forem/pull/406)
+* 第一次貢獻 commit 到 open source project: [PR #383](https://github.com/radar/forem/pull/383), [PR #406](https://github.com/radar/forem/pull/406)
 
 ## CHANGELOG
 

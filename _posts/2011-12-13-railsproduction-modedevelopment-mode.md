@@ -22,7 +22,7 @@ redirect_from:
 
 - - - - - - - -
 
-How to showing error message on web just time in production mode, like in development mode?
+How to show error message on web just time in production mode, like in development mode?
 
 ## in config/environments/production.rb
 # find "config.consider_all_requests_local"

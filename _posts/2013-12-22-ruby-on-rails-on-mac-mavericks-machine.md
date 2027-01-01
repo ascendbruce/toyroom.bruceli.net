@@ -21,7 +21,7 @@ Rails 環境以外的設定還可以參考我的 [個人環境設定 Memo](https
 有些的順序非常重要，所以沒事就照順序裝吧！
 
 1. 工具、套件管理 (GCC, Homebrew)
-2. ImageMagic
+2. ImageMagick
 3. MySQL
 4. RVM and Rubies
 5. Rails

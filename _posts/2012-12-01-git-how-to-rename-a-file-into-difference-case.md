@@ -11,9 +11,9 @@ comments: true
 <a href="{% link _posts/2012-12-01-git-how-to-rename-a-file-into-difference-case.md %}" class="lang-btn lang-current">EN</a>
 <a href="{% link _posts/2012-11-29-git-how-to-rename-a-file-into-difference-case.md %}" class="lang-btn">TW</a>
 
-Yesterday I carelessly made a typo on case of directory name. Result in Rails can't find file correctly. But when I try to rename it. I found out that git doesn't recognize a change that same name in differ case (case-insensitive).
+Yesterday I carelessly made a typo on case of directory name. Result in Rails can't find file correctly. But when I try to rename it. I found out that git doesn't recognize a change that same name in a different case (case-insensitive).
 
-Althought I can run this
+Although I can run this
 
     git config core.ignorecase false
 
@@ -30,7 +30,7 @@ And this is my final solution：
     git add .
     git commit -m "Fix case typo"
 
-In some tutorials, they commit on "typo_temp" step. While I just put it in staging area, it still work.
+In some tutorials, they commit on "typo_temp" step. While I just put it in staging area, it still works.
 
 
 BTW, the mistake I made is:
@@ -44,7 +44,7 @@ I want `/users` routes to `/app/controller/api/users_controller` (like scope :mo
 
 But, Yes, I made the typo on `api/` folder (as `Api/`)
 
-The strange thing is, it works on my laptop. But throws this expection on production machine:
+The strange thing is, it works on my laptop. But throws this exception on production machine:
 
      ActionController::RoutingError (uninitialized constant Api)
 

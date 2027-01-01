@@ -25,7 +25,7 @@ Following by [this post][1]:
 
 Then upload to heroku, it's done!
 
-I didn't add additional config in config/environments/production.rb as [this post][1] said. But it still work.
+I didn't add additional config in config/environments/production.rb as [this post][1] said. But it still works.
 
 This is my mailer config (I put it in config/initializers/mail.rb):
 		ActionMailer::Base.smtp_settings = {

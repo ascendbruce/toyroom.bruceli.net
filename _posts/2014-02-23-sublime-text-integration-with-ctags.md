@@ -96,7 +96,7 @@ which ctags # 應該出現 /usr/local/bin/ctags
 
 由於 .tags 也是純文字檔，全 project 搜尋時也會找到其內容，而且因為是 `.` 開頭，通常都蠻前面的，有點惱人。因此用 User Preference 將這幾個檔案排除，除了搜尋不到，也會從左側檔案列表內消失。
 
-選單 Sublime Text > Prefences > Settings - User
+選單 Sublime Text > Preferences > Settings - User
 
 ``` ruby
 {
@@ -117,7 +117,7 @@ which ctags # 應該出現 /usr/local/bin/ctags
 echo '--regex-ruby=/^[ \t]*scope[ \t]*:([a-zA-Z0-9_]+)/\1/' >> ~/.ctags
 ```
 
-之後 rebuid 各專案的 ctags 就抓得到了
+之後 rebuild 各專案的 ctags 就抓得到了
 
 ### 追到 gems 的 source code 裡去
 

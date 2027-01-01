@@ -14,7 +14,7 @@ preview_image: /images/posts/2018-02-04-iphone-grayscale-preview.png
 
 ![iPhone 灰階模式預覽]({% link images/posts/2018-02-04-iphone-grayscale-preview.png %})
 
-最近因為 [NY Times 刊登了一篇講「把 iPhone 調成灰階以抵抗手機成癮」的文章](https://www.nytimes.com/2018/01/12/technology/grayscale-phone.html)，讓這件事進入大眾的視線。但文章看得人多，實際改成灰階的人好像蠻少的，大多的文章也停留在「噢我剛才看到某篇文章因此把手機改成灰階，現在感覺好極了」的結論。
+最近因為 [NY Times 刊登了一篇講「把 iPhone 調成灰階以抵抗手機成癮」的文章](https://www.nytimes.com/2018/01/12/technology/grayscale-phone.html)，讓這件事進入大眾的視線。但文章看的人多，實際改成灰階的人好像蠻少的，大多的文章也停留在「噢我剛才看到某篇文章因此把手機改成灰階，現在感覺好極了」的結論。
 
 所以我就想來分享一下，實際使用整整兩週的灰階手機有什麼感覺、學到什麼經驗。
 
@@ -26,7 +26,7 @@ Settings > General > Accessibility > Display Accommodations > 開啟 Color Filte
 
 ### 困難一：還是有需要顏色的時候
 
-我是工程師，手機上有不少 app 開發中的 beta 版，有時候會需要對照螢幕截圖與設計稿，只要 icon、色塊有關都是都需要顏色的。
+我是工程師，手機上有不少 app 開發中的 beta 版，有時候會需要對照螢幕截圖與設計稿，只要 icon、色塊有關的都是需要顏色的。
 
 另外還有使用內建相機 app 拍照時，不太清楚拍得如何，例如風景照是不是夠鮮豔。還有在要分享時會快速地修照片（裁切、filter），這類也都需要顏色。
 
@@ -69,7 +69,7 @@ Settings > General > Accessibility > Increase Contrast
 
 ## 學到的經驗
 
-經過適應之後，效果確實有的，滑手機的分鐘數從原本約 4hr/day 降到約 2.5hr/day。手機從彩色變成灰階、視覺刺激下降後，會發現大部分的 app 其實沒你想像的有趣；手遊會變得很無聊、Instagram 看照片會變得像在看舊報紙。我會想把手機當成傳統手機＋瑞士刀的感覺，有需求時使用，但沒事不會把瑞士刀拿出來賞玩（以前會）。
+經過適應之後，效果確實是有的，滑手機的分鐘數從原本約 4hr/day 降到約 2.5hr/day。手機從彩色變成灰階、視覺刺激下降後，會發現大部分的 app 其實沒你想像的有趣；手遊會變得很無聊、Instagram 看照片會變得像在看舊報紙。我會想把手機當成傳統手機＋瑞士刀的感覺，有需求時使用，但沒事不會把瑞士刀拿出來賞玩（以前會）。
 
 因為用了灰階模式，學到第一手的色盲經驗，發現不少 app、網站其實有基本 accessibility 的問題，有些流行但不是每個工程師都會去考量、沒特別測試的話根本不會發現。
 
